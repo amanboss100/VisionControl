@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#080D14</color>
+    <color name="glass_fill">#C2101C2B</color>
+    <color name="glass_stroke">#3300E5FF</color>
+    <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_green">#00FF88</color>
+    <color name="neon_red">#FF3B5C</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#9FB0C3</color>
+</resources>

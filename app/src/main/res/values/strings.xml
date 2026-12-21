@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisionControl</string>
+    <string name="accessibility_description">Enables offline hands-free cursor click, scroll, and back actions using on-device eye and blink tracking.</string>
+</resources>
